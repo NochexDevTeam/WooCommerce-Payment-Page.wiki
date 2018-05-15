@@ -17,3 +17,6 @@ See if the Nochex module has been uploaded to your website files;
 * Go to your website files and public_html/wp_content/plugins/Woocommerce-nochex-payment-gateway
 * Try deleting the folder Woocommerce-nochex-payment-gateway and all of its contents then try the installation process again.
 * If you have tried doing the above instructions, delete the Woocommerce-nochex-payment-gateway as mentioned above and raise a support ticket here with details of your issue, version of Woocommerce so we can help to resolve the issue.
+
+### Still experiencing problems?
+Please [open](https://support.nochex.com/integration.php) a support ticket with details of your issues, the version of your WooCommerce plugin so we can help to resolve your integration problems.
