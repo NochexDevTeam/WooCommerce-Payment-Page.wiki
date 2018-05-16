@@ -23,4 +23,4 @@ downloaded Nochex plugin. Select the file and click Open.
 
 10. Fill in all the necessary details, ensure the Enable Nochex box is checked and that your Nochex email address / merchant ID has been entered correctly and click Save Changes
 
-11. To test the Nochex plugin check the enable Nochex Test Mode box and complete a test transaction. Always remember to uncheck the Enable Nochex Test Mode box when you want to start ac
+11. To test the Nochex plugin check the enable Nochex Test Mode box and complete a test transaction. Always remember to uncheck the Enable Nochex Test Mode box when you want to start accepting live payments
